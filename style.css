@@ -1,0 +1,291 @@
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+
+    background:#0f1117;
+
+    overflow:hidden;
+
+}
+
+/* ==========================================
+   CALCULATOR
+========================================== */
+
+.calculator{
+
+    width:380px;
+
+    background:#1b1f2a;
+
+    border-radius:30px;
+
+    padding:25px;
+
+    box-shadow:
+    0 0 20px rgba(0,0,0,.5),
+    inset 0 1px 1px rgba(255,255,255,.05);
+
+}
+
+/* ==========================================
+   DISPLAY
+========================================== */
+
+.display{
+
+    background:#12151d;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    box-shadow:
+    inset 0 0 10px rgba(0,0,0,.6);
+
+}
+
+#history{
+
+    height:25px;
+
+    text-align:right;
+
+    color:#888;
+
+    font-size:16px;
+
+    margin-bottom:10px;
+
+    overflow:hidden;
+
+}
+
+#result{
+
+    width:100%;
+
+    border:none;
+
+    background:none;
+
+    outline:none;
+
+    text-align:right;
+
+    color:#ffffff;
+
+    font-size:42px;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.buttons{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:15px;
+
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.btn{
+
+    height:72px;
+
+    border:none;
+
+    border-radius:18px;
+
+    cursor:pointer;
+
+    font-size:24px;
+
+    color:white;
+
+    transition:.15s;
+
+    user-select:none;
+
+}
+
+/* Hover */
+
+.btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* Klik */
+
+.btn:active{
+
+    transform:scale(.92);
+
+}
+
+/* ==========================================
+   NUMBER
+========================================== */
+
+.number{
+
+    background:#2d3444;
+
+}
+
+.number:hover{
+
+    background:#384153;
+
+}
+
+/* ==========================================
+   OPERATOR
+========================================== */
+
+.operator{
+
+    background:#ff9800;
+
+    color:#fff;
+
+}
+
+.operator:hover{
+
+    background:#ffad33;
+
+}
+
+/* ==========================================
+   FUNCTION
+========================================== */
+
+.function{
+
+    background:#4d5566;
+
+}
+
+.function:hover{
+
+    background:#646d80;
+
+}
+
+/* ==========================================
+   EQUAL
+========================================== */
+
+.equal{
+
+    background:#00c853;
+
+    color:white;
+
+}
+
+.equal:hover{
+
+    background:#17df6d;
+
+}
+
+/* ==========================================
+   ZERO BUTTON
+========================================== */
+
+.zero{
+
+    grid-column:span 2;
+
+}
+
+/* ==========================================
+   EFFECT
+========================================== */
+
+.btn{
+
+    box-shadow:
+
+    0 5px 10px rgba(0,0,0,.35),
+
+    inset 0 1px 1px rgba(255,255,255,.05);
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:450px){
+
+.calculator{
+
+width:100%;
+
+height:100vh;
+
+border-radius:0;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:flex-end;
+
+padding:20px;
+
+}
+
+.buttons{
+
+gap:12px;
+
+}
+
+.btn{
+
+height:68px;
+
+font-size:22px;
+
+}
+
+#result{
+
+font-size:38px;
+
+}
+
+}
